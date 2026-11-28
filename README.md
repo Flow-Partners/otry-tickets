@@ -13,7 +13,7 @@ Tickets, plans and status for the Orty project, kept as Markdown files. Git is t
 <!-- board:start -->
 | Ticket | Title | Priority | Status | Sprint | % | Assignee |
 |--------|-------|----------|--------|--------|---|----------|
-| [T-0001](tickets/T-0001.md) | Foundation & Environment | P0 | In Progress | S0 | 94% | unassigned |
+| [T-0001](tickets/T-0001.md) | Foundation & Environment | P0 | In Progress | S0 | 95% | unassigned |
 | [T-0002](tickets/T-0002.md) | Users, Roles & Access | P0 | Done (blocked) | S0 | 100% | unassigned |
 | [T-0003](tickets/T-0003.md) | Product Management | P0 | In Progress | S1 | 96% | unassigned |
 | [T-0004](tickets/T-0004.md) | Multiple Barcodes | P0 | In Progress | S1 | 85% | unassigned |
@@ -35,7 +35,7 @@ Tickets, plans and status for the Orty project, kept as Markdown files. Git is t
 | [T-0020](tickets/T-0020.md) | Reports | P1 | Done | S5 | 100% | unassigned |
 | [T-0021](tickets/T-0021.md) | Automatic Backup | P1 | In Progress | S5 | 99% | unassigned |
 | [T-0022](tickets/T-0022.md) | POS Dashboard | P2 | Done | S5 | 100% | unassigned |
-| [T-0023](tickets/T-0023.md) | Offline Mode & PWA | P0 | In Progress | S6 | 89% | unassigned |
+| [T-0023](tickets/T-0023.md) | Offline Mode & PWA | P0 | In Progress | S6 | 96% | unassigned |
 | [T-0024](tickets/T-0024.md) | Offline Conflict Handling | P1 | Done | S6 | 100% | unassigned |
 | [T-0025](tickets/T-0025.md) | Multiple Branches | P1 | Done | S6 | 100% | unassigned |
 | [T-0026](tickets/T-0026.md) | API QA & Security | P0 | In Progress | S7 | 86% | unassigned |
