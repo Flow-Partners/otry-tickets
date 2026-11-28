@@ -13,7 +13,7 @@ Tickets, plans and status for the Orty project, kept as Markdown files. Git is t
 <!-- board:start -->
 | Ticket | Title | Priority | Status | Sprint | % | Assignee |
 |--------|-------|----------|--------|--------|---|----------|
-| [T-0001](tickets/T-0001.md) | Foundation & Environment | P0 | In Progress | S0 | 97% | unassigned |
+| [T-0001](tickets/T-0001.md) | Foundation & Environment | P0 | In Progress | S0 | 98% | unassigned |
 | [T-0002](tickets/T-0002.md) | Users, Roles & Access | P0 | Done (blocked) | S0 | 100% | unassigned |
 | [T-0003](tickets/T-0003.md) | Product Management | P0 | In Progress | S1 | 100% | unassigned |
 | [T-0004](tickets/T-0004.md) | Multiple Barcodes | P0 | Done | S1 | 100% | unassigned |
