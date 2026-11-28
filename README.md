@@ -41,5 +41,5 @@ Tickets, plans and status for the Orty project, kept as Markdown files. Git is t
 | [T-0026](tickets/T-0026.md) | API QA & Security | P0 | Done | S7 | 100% | unassigned |
 | [T-0027](tickets/T-0027.md) | Project Management & Handover | P1 | Done | S7 | 100% | unassigned |
 | [T-0279](tickets/T-0279.md) | Settings & Receipts | P1 | Done | S2 | 100% | unassigned |
-| [T-0312](tickets/T-0312.md) | Wave C: Tickets, warehouses, points, vendors, staff, discounts and returns | P1 | In Progress | S8 | 37% | unassigned |
+| [T-0312](tickets/T-0312.md) | Wave C: Tickets, warehouses, points, vendors, staff, discounts and returns | P1 | In Progress | S8 | 86% | unassigned |
 <!-- board:end -->
