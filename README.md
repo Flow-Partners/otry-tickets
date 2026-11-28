@@ -15,13 +15,13 @@ Tickets, plans and status for the Orty project, kept as Markdown files. Git is t
 |--------|-------|----------|--------|--------|---|----------|
 | [T-0001](tickets/T-0001.md) | Foundation & Environment | P0 | In Progress | S0 | 95% | unassigned |
 | [T-0002](tickets/T-0002.md) | Users, Roles & Access | P0 | Done (blocked) | S0 | 100% | unassigned |
-| [T-0003](tickets/T-0003.md) | Product Management | P0 | In Progress | S1 | 96% | unassigned |
-| [T-0004](tickets/T-0004.md) | Multiple Barcodes | P0 | In Progress | S1 | 85% | unassigned |
+| [T-0003](tickets/T-0003.md) | Product Management | P0 | In Progress | S1 | 100% | unassigned |
+| [T-0004](tickets/T-0004.md) | Multiple Barcodes | P0 | In Progress | S1 | 95% | unassigned |
 | [T-0005](tickets/T-0005.md) | Suppliers | P1 | Done | S1 | 100% | unassigned |
 | [T-0006](tickets/T-0006.md) | Price Change History | P1 | Done | S1 | 100% | unassigned |
 | [T-0007](tickets/T-0007.md) | Audit Log | P1 | Done | S1 | 100% | unassigned |
-| [T-0008](tickets/T-0008.md) | Stock Management | P0 | In Progress | S2 | 96% | unassigned |
-| [T-0009](tickets/T-0009.md) | Sales / Billing | P0 | In Progress | S2 | 98% | unassigned |
+| [T-0008](tickets/T-0008.md) | Stock Management | P0 | In Progress | S2 | 100% | unassigned |
+| [T-0009](tickets/T-0009.md) | Sales / Billing | P0 | In Progress | S2 | 100% | unassigned |
 | [T-0010](tickets/T-0010.md) | Bill History | P1 | Done | S2 | 100% | unassigned |
 | [T-0011](tickets/T-0011.md) | Price Checker | P2 | Done | S2 | 100% | unassigned |
 | [T-0012](tickets/T-0012.md) | Barcode Printing | P2 | Done | S3 | 100% | unassigned |
@@ -33,12 +33,12 @@ Tickets, plans and status for the Orty project, kept as Markdown files. Git is t
 | [T-0018](tickets/T-0018.md) | Customer Credit (Khata) | P1 | Done | S4 | 100% | unassigned |
 | [T-0019](tickets/T-0019.md) | Daily Cash Closing | P1 | Done | S4 | 100% | unassigned |
 | [T-0020](tickets/T-0020.md) | Reports | P1 | Done | S5 | 100% | unassigned |
-| [T-0021](tickets/T-0021.md) | Automatic Backup | P1 | In Progress | S5 | 99% | unassigned |
+| [T-0021](tickets/T-0021.md) | Automatic Backup | P1 | In Progress | S5 | 100% | unassigned |
 | [T-0022](tickets/T-0022.md) | POS Dashboard | P2 | Done | S5 | 100% | unassigned |
-| [T-0023](tickets/T-0023.md) | Offline Mode & PWA | P0 | In Progress | S6 | 96% | unassigned |
+| [T-0023](tickets/T-0023.md) | Offline Mode & PWA | P0 | In Progress | S6 | 97% | unassigned |
 | [T-0024](tickets/T-0024.md) | Offline Conflict Handling | P1 | Done | S6 | 100% | unassigned |
 | [T-0025](tickets/T-0025.md) | Multiple Branches | P1 | Done | S6 | 100% | unassigned |
-| [T-0026](tickets/T-0026.md) | API QA & Security | P0 | In Progress | S7 | 86% | unassigned |
+| [T-0026](tickets/T-0026.md) | API QA & Security | P0 | In Progress | S7 | 95% | unassigned |
 | [T-0027](tickets/T-0027.md) | Project Management & Handover | P1 | In Progress | S7 | 97% | unassigned |
 | [T-0279](tickets/T-0279.md) | Settings & Receipts | P1 | Done | S2 | 100% | unassigned |
 <!-- board:end -->
